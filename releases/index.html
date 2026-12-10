@@ -1,16 +1,22 @@
 <!DOCTYPE html>
 <html lang="ro">
 	<head>
-    	<title>Releases</title>
+		<title>Kenn Loner | Steppy Groove</title>
 		<meta charset="UTF-8">
-    	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-    	<meta name="description" content="Official website of Kenn Loner, House music producer and artist.">
-    	<meta name="keywords" content="Kenn Loner, Kenn Loner Music, Kenn Loner Records, Music Producer, House Music, Melodic House">
-    	<meta property="og:title" content="Kenn Loner | Releases">
-    	<meta property="og:description" content="Kenn Loner, House Music Producer. Like, Follow, Subscribe.">
-    	<meta property="og:image" content="https://kennloner.com/img/logo.png">
-    	<meta property="og:url" content="https://kennloner.com/releases/">
-	    <link rel="icon" type="image/png" href="../img/logo.png">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<!-- Open Graph (Facebook, WhatsApp, Telegram, LinkedIn) -->
+		<meta property="og:type" content="website">
+		<meta property="og:title" content="Steppy Groove">
+		<meta property="og:description" content="Pre-Save on Spotify.">
+		<meta property="og:image" content="https://kennloner.com/img/coverart/steppygroovecover.jpg">
+		<meta property="og:url" content="https://kennloner.com/releases/steppygroove">
+		<!-- Twitter -->
+		<meta name="twitter:card" content="summary_large_image">
+		<meta name="twitter:title" content="Steppy Groove">
+		<meta name="twitter:description" content="Pre-Save on Spotify.">
+		<meta name="twitter:image" content="https://kennloner.com/img/coverart/steppygroovecover.jpg">
+		<!-- Favicon -->
+		<link rel="icon" type="image/png" href="https://kennloner.com/img/coverart/steppygroovecover.jpg">			
 <!-- Meta Pixel Code -->
 		<script>
 			!function(f,b,e,v,n,t,s)
@@ -25,194 +31,107 @@
 			fbq('track', 'PageView');
 		</script>
 		<noscript>
-			<img height="1" width="1" style="display:none"
-			src="https://www.facebook.com/tr?id=1333642738823803&ev=PageView&noscript=1" />
+			<img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1333642738823803&ev=PageView&noscript=1" />
 		</noscript>
-<!-- End Meta Pixel Code -->
-	    <style>
-			* { box-sizing: border-box;	margin: 0;	padding: 0;	}
+<!-- Meta Pixel Code -->	
+
+		<style>
+			* { box-sizing: border-box; margin: 0; padding: 0; }
 			body {
-				background-color: #000000;
-				color: #ffffff;
+				background: #000;
+				color: #fff;
 				font-family: 'Montserrat';
-				display: flex;
-				flex-direction: column;
-				align-items: center;
-				justify-content: space-between;
-				min-height: 100vh;
 				min-height: 100dvh;
-				margin: 0;
-				padding: 10px 10px 10px 10px; 
-				position: relative;
-				overflow-x: hidden;
-			}
-			.main-wrapper {
 				display: flex;
 				flex-direction: column;
 				align-items: center;
-				justify-content: center;
-				width: 100%;
-				flex: 1; 
+				padding: 12px;
+			}
+/* Fundal blurat */
+			.blurred-bg {
+				position: fixed;
+				inset: -5%;
+				background: url('../../img/coverart/steppygroovecover.jpg') center/cover;
+				filter: blur(5px) brightness(0.55);
+				z-index: 0;
+				pointer-events: none;
 			}
 			.container {
+				position: relative;
+				z-index: 1;
+				width: 100%;
 				max-width: 440px;
-            	width: 96%;
-            	text-align: center;
-            	margin: 0 auto;
-            	display: flex;
-            	flex-direction: column;
-            	align-items: center;
-    		}
+				background: rgba(0, 0, 0, 0.45);
+				backdrop-filter: blur(12px);
+				-webkit-backdrop-filter: blur(12px);
+				border: 1px solid rgba(255, 255, 255, 0.1);
+				border-radius: 1px;
+				padding: 20px;
+				display: flex;
+				flex-direction: column;
+				align-items: center;
+				gap: 9px;
+				text-align: center;
+				margin: auto 0;
+			}
 
-			h1 {
-				font-size: 42px;
-				font-weight: 900;
-				letter-spacing: 14px;
-				margin-left: 14px;
-				line-height: 0.95;
-				margin-bottom: 0px;
-		    	text-transform: uppercase;
-            	text-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
-            	width: 100%;
+/* Navigare */
+			.nav-row {
+				display: flex;
+				gap: 8px;
+				width: 100%;
 			}
-		
-			p { 
-				color: #ffffff; 
-				font-weight: 600; 
-				letter-spacing: 32px;
-				margin-left: 32px;
-				margin-bottom: 10px; 
-				font-size: 14px; 
-				line-height: 1.2;
-				text-transform: uppercase;
-				animation: neonReleases 4s infinite alternate ease-in-out;
-			}
-			@keyframes neonReleases {
-				0% {
-					color: #ffffff;
-					text-shadow: 0 0 5px #ffffff, 0 0 15px #00f2fe; /* Azuriu Neon */
-				}
-				33% {
-					color: #ffffff;
-					text-shadow: 0 0 5px #ffffff, 0 0 15px #ff007f; /* Magenta Neon */
-				}
-				66% {
-					color: #ffffff;
-					text-shadow: 0 0 5px #ffffff, 0 0 15px #ffd700; /* Aur Neon */
-				}
-				100% {
-					color: #ffffff;
-					text-shadow: 0 0 5px #ffffff, 0 0 15px #00ff88; /* Verde Neon */
-				}
-			}
-			.line {
-				border: 0;
-				height: 1px;
-				background: rgba(255, 255, 255, 0.1); 
-				width: 100%;      
-				margin: 9px auto;
-			}
-			.release-button {
-				display: block;
-				width: 100%; 
-				background: rgba(29, 185, 84, 0.04);
-				color: #ffffff;
+			.nav-row a {
+				flex: 1;
+				padding: 8px;
+				color: #94a3b8;
 				text-decoration: none;
-				line-height: 1.6;
-				padding: 6px 6px;            
-				border: 1px solid rgba(29, 185, 84, 0.6);
-				border-radius: 9px; 
-				font-size: 12px;
-				font-weight: 300;
-				letter-spacing: 6px;
-				margin-left: 6px;
+				font-size: 10px;
+				font-weight: 800;
 				text-transform: uppercase;
-				margin-bottom: 2px;
-				box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4), inset 0 0 10px rgba(29, 185, 84, 0.1);
-				transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+				letter-spacing: 2px;
+				white-space: nowrap;
+				background: rgba(255, 255, 255, 0.03);
+				border: 1px solid rgba(255, 255, 255, 0.08);
+				border-radius: 3px;
+				transition: 0.2s;
 			}
-			.release-button:hover {
-				transform: translateY(-3px);
-				border-color: rgba(29, 185, 84, 1);
-				background: rgba(29, 185, 84, 0.12);
-				box-shadow: 0 0 25px rgba(29, 185, 84, 0.45), inset 0 0 8px rgba(29, 185, 84, 0.2);
-			}
-			.release-button span {
-				font-size: 12px;
-				opacity: 0.8;
-				font-weight: 400;
-				letter-spacing: 6px;
-				margin-left: 6px;
-				display: inline-block;
-				margin-top: 0px;
-				color: #00f2fe; 
-			}
-			.mainstage-button {
-				display: block;
-				width: 100%; 
-				background-color: rgba(255, 255, 255, 0.02);
-				color: #ffffff;
-				text-decoration: none !important;
-				padding: 6px 6px;
+			.nav-row a:hover { color: #00f2fe; border-color: rgba(0, 242, 254, 0.4); }
+/* Copertă */
+			.artwork {
+				width: 180px;
+				height: 180px;
+				border-radius: 3px;
 				border: 1px solid rgba(255, 255, 255, 0.15);
-				border-radius: 8px;
-				font-size: 12px;
-				font-weight: 300;
-				letter-spacing: 3px;
-				margin-left: 3px;
-				text-transform: uppercase;
-				transition: all 0.3s ease;
-				margin-bottom: 0px;
-				box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+				object-fit: cover;
 			}
-			.mainstage-button:hover {
-				background-color: rgba(255, 255, 255, 0.06);
-				border-color: #00f2fe; 
-				color: #ffffff;
-				box-shadow: 0 0 20px rgba(0, 242, 254, 0.3);
-				transform: translateY(-2px);
-			}
-			.stay-tuned {
-				padding: 16px 0;
-				margin: 0;
-				font-size: 21px;
-				letter-spacing: 14px;
-				margin-left: 14px;
-				text-transform: uppercase;
-				font-weight: 600;
-				display: inline-block;
-			}
-			.stay-tuned span {
-				display: inline-block;
-				animation: waveMotion 2s infinite ease-in-out alternate;
-			}
-			.stay-tuned span:nth-child(1) { animation-delay: 0.5s; }
-			.stay-tuned span:nth-child(2) { animation-delay: 0.2s; }
-			.stay-tuned span:nth-child(3) { animation-delay: 0.6s; }
-			.stay-tuned span:nth-child(4) { animation-delay: 0.3s; }
-			.stay-tuned span:nth-child(5) { animation-delay: 0.7s; }
-			.stay-tuned span:nth-child(6) { animation-delay: 0.4s; }
-			.stay-tuned span:nth-child(7) { animation-delay: 0.8s; }
-			.stay-tuned span:nth-child(8) { animation-delay: 0.1s; }
-			.stay-tuned span:nth-child(9) { animation-delay: 0.9s; }
 
-			@keyframes waveMotion {
-				0% {
-					transform: translateY(0px) rotate(0deg);
-					color: #ffffff;
-					text-shadow: 0 0 5px #ffffff;
-				}
-				100% {
-					transform: translateY(-4px) rotate(1.5deg); /* Mișcare mică în sus și o ușoară înclinare */
-					color: #ffd700;
-					text-shadow: 0 0 12px #ffd700;
-				}
+/* Iconițe Streaming */
+			.stream-icons {
+				display: flex;
+				justify-content: space-between;
+				width: 100%;
+				padding: 6px 0;
 			}
+			.stream-icons img {
+				width: 20px;
+				height: 20px;
+				filter: grayscale(100%) brightness(0.85);
+				transition: 0.2s;
+			}
+			.stream-icons img:hover { filter: none; transform: scale(1.15); }
+/* Detalii Piesă */
+			.track-details {
+				font-size: 0.83rem;
+				color: #94a3b8;
+				line-height: 1.5;
+				text-align: left;
+				display: flex;
+				flex-direction: column;
+				gap: 3px;
+			}
+/* Footer */
 			footer {
-			width: 96%;
-				max-width: 440px;
-				margin-left: auto;
-				margin-right: auto;
 				position: relative;
 				z-index: 1;
 				margin-top: auto;
@@ -226,88 +145,68 @@
 			}
 			footer a { color: #fff; text-decoration: none; opacity: 0.5; }
 			footer a:hover { opacity: 1; }
-			.social-icons {
-				display: flex;
-            	justify-content: center;
-            	gap: 21px;
-            	padding-top: 15px;
-				padding-bottom: 15px;
-            	flex-wrap: wrap;
-            	width: 100%;
+        
+			.presave-button {
+				display: block;
+				width: 100%; 
+				background: rgba(29, 185, 84, 0.04);
+				color: #ffffff;
+				text-decoration: none;
+				line-height: 1.6;
+				padding: 16px 0px;            
+				border: 1px solid rgba(29, 185, 84, 0.6);
+				border-radius: 8px; 
+				font-size: 8px;
+				font-weight: 600;
+				letter-spacing: 2px;
+				text-transform: uppercase;
+				margin-bottom: 0px;
+				box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4), inset 0 0 10px rgba(29, 185, 84, 0.1);
+				transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
 			}
-			.social-icons a img {
-				width: 20px;
-            	height: 20px;
-            	filter: grayscale(100%) brightness(0.8);
-            	transition: all 0.4s ease;
+	
+			.presave-button:hover {
+					transform: translateY(-3px);
+					border-color: rgba(29, 185, 84, 1);
+					background: rgba(29, 185, 84, 0.12);
+					box-shadow: 0 0 25px rgba(29, 185, 84, 0.45), inset 0 0 8px rgba(29, 185, 84, 0.2);
 			}
-			.social-icons a img:hover {
-				filter: grayscale(0%) brightness(1);
-            	transform: scale(1.15);
-			}              
+		
+			.presave-button span {
+					font-size: 9px;
+					opacity: 0.8;
+					font-weight: 300;
+					letter-spacing: 1px;
+					display: inline-block;
+					margin-top: 3px;
+					color: #00f2fe; 
+			}
+		
 		</style>
 	</head>
 	<body>
-		<div class="main-wrapper">
-		    <div class="container">	
-				<h1>KENN <br> LONER</h1>
-				<hr class="line">
-				<p>RELEASES</p>
-				<a href="../releases/resurgencetango/" class="release-button" onclick="fbq('track', 'ViewContent', {content_name: 'Equilibrium'})">
-                RESURGENCE TANGO
-            	</a>
-				<a href="../releases/equilibrium/" class="release-button" onclick="fbq('track', 'ViewContent', {content_name: 'Equilibrium'})">
-                EQUILIBRIUM
-            	</a>
-            	<a href="../releases/throwback/" class="release-button" onclick="fbq('track', 'ViewContent', {content_name: 'Throwback'})">
-                THROWBACK
-            	</a>
-				<a href="../releases/pianodrive/" class="release-button" onclick="fbq('track', 'ViewContent', {content_name: 'Piano Drive'})">
-                PIANO DRIVE
-            	</a>
-				<a href="../releases/goldenhorizon/" class="release-button" onclick="fbq('track', 'ViewContent', {content_name: 'Golden Horizon'})">
-                GOLDEN HORIZON
-            	</a>	
-				<a href="../releases/amarcord/" class="release-button" onclick="fbq('track', 'ViewContent', {content_name: 'Amarcord'})">
-                AMARCORD
-				</a>			
-				<a href="../releases/boomyneon/" class="release-button" onclick="fbq('track', 'ViewContent', {content_name: 'Boomy Neon'})">
-                BOOMY NEON
-				</a>    	
-	            <a href="../releases/thetramp/" class="release-button" onclick="fbq('track', 'ViewContent', {content_name: 'The Tramp'})">
-                THE TRAMP
-            	</a>
-				<hr class="line">
-				<a href="../" class="mainstage-button" onclick="fbq('track', 'ViewContent', {content_name: 'Main Stage'})">
-            	MAIN STAGE
-        		</a>
-				<hr class="line">
-        		<p class="stay-tuned">
-					<span>S</span><span>T</span><span>A</span><span>Y</span><br>
-					<span>T</span><span>U</span><span>N</span><span>E</span><span>D</span>
-				</p>				
-	   		 </div>
-		</div>
-	    <footer>
-			<div class="social-icons">
-				<!-- Rețele Sociale -->
-  				<a href="https://x.com/KennLoner" target="_blank" onclick="fbq('trackCustom', 'SocialClick', {platform: 'X'});"><img src="../Icons/twitterold-icon48.png" alt="X"></a>
-  				<a href="https://www.instagram.com/kennloner/" target="_blank" onclick="fbq('trackCustom', 'SocialClick', {platform: 'Instagram'});"><img src="../Icons/instagram-icon48.png" alt="Instagram"></a>
-  				<a href="https://www.facebook.com/KennLoner/" target="_blank" onclick="fbq('trackCustom', 'SocialClick', {platform: 'Facebook'});"><img src="../Icons/facebook-icon48.png" alt="Facebook"></a>
-				<a href="https://www.tiktok.com/@kennloner" target="_blank" onclick="fbq('trackCustom', 'SocialClick', {platform: 'TikTok'});"><img src="../Icons/tiktok-icon48.png" alt="TikTok"></a>
-  				<a href="https://www.youtube.com/@KennLonerOfficial" target="_blank" onclick="fbq('trackCustom', 'SocialClick', {platform: 'YouTube'});"><img src="../Icons/youtube2-icon48.png" alt="YouTube"></a>
-				<!-- High-Intent -->
-  				<a href="https://music.amazon.com/artists/B0GV55F593/kenn-loner" target="_blank" onclick="fbq('track', 'Lead', {content_name: 'Amazon Music'});"><img src="../Icons/amazon-icon48.png" alt="AmazonMusic"></a>
- 				<a href="https://music.apple.com/us/artist/kenn-loner/1888571390" target="_blank" onclick="fbq('track', 'Lead', {content_name: 'Apple Music'});"><img src="../Icons/applemusic-icon48.png" alt="AppleMusic"></a>
-				<a href="https://open.spotify.com/artist/5NRPOsghCmNLOkZBGZAgVL" target="_blank" onclick="fbq('track', 'Lead', {content_name: 'Spotify'});"><img src="../Icons/spotify-icon48.png" alt="Spotify"></a>
+<div class="blurred-bg"></div>
+			<div class="container">
+				<nav class="nav-row">
+					<a href="../../" onclick="fbq('track', 'ViewContent', {content_name: 'Main Stage'})";>KENN LONER</a>
+					<a href="../../releases/" onclick="fbq('track', 'ViewContent', {content_name: 'Releases'})";>RELEASES</a>
+				</nav>
+				<iframe src="https://show.co/social-unlock/1kNawNglmnhdvfVgshkORo/widget" width="100%" height="300" frameborder="0"></iframe>
+				<div class="track-details">
+					<p><strong>Produced, Mixed, and Mastered by:</strong> Kenn Loner</p>
+					<p><strong>Release date:</strong> Decembre 18, 2026</p>
+					<p>"Steppy Groove" is a high-energy Dance track, driven by a bold, rhythmically steppy brass lead and a sharp  sawtooth bassline.</p>
+					<p>The track features fun, uplifting melody progression built around driving electro elements.</p>
+					
+				</div>
 			</div>
-				<hr class="line">
-				© 2026 KENN LONER RECORDS.
-			<div>	
-        		<a href="../privacy.html" onclick="fbq('track', 'ViewContent', {content_name: 'Privacy'})">Privacy Policy</a> | 
-       		 	<a href="../terms.html" onclick="fbq('track', 'ViewContent', {content_name: 'Term of Use'})">Terms Of Use</a> | 
-		        <a href="../cookies.html" onclick="fbq('track', 'ViewContent', {content_name: 'Cookies'})">Cookies Settings</a>
-    		</div>
+		<footer>
+			<p>© 2026 KENN LONER RECORDS. All rights reserved.</p>
+			<div>
+				<a href="../privacy.html" onclick="fbq('track', 'ViewContent', {content_name: 'Privacy'})">Privacy Policy</a> |
+				<a href="../terms.html" onclick="fbq('track', 'ViewContent', {content_name: 'Term of Use'})">Terms of Use</a> |
+				<a href="../cookies.html" onclick="fbq('track', 'ViewContent', {content_name: 'Cookies'})">Cookies Settings</a>
+			</div>
 		</footer>
 	</body>
 </html>
