@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ro">
 	<head>
-		<title>Resurgence Tango</title>
+		<title>Kenn Loner | Resurgence Tango</title>
 		<meta charset="UTF-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
 		<!-- Open Graph (Facebook, WhatsApp, Telegram, LinkedIn) -->
@@ -106,20 +106,54 @@
 				object-fit: cover;
 			}
 
-/* Iconițe Streaming */
-			.stream-icons {
+/* Butoane Streaming (Full Width) */
+			.stream-links {
 				display: flex;
-				justify-content: space-between;
+				flex-direction: column;
+				gap: 8px;
 				width: 100%;
 				padding: 6px 0;
 			}
-			.stream-icons img {
-				width: 20px;
-				height: 20px;
-				filter: grayscale(100%) brightness(0.85);
-				transition: 0.2s;
+			.stream-btn {
+				display: flex;
+				align-items: center;
+				justify-content: space-between;
+				width: 100%;
+				padding: 11px 14px;
+				background: rgba(255, 255, 255, 0.04);
+				border: 1px solid rgba(255, 255, 255, 0.09);
+				border-radius: 4px;
+				color: #e2e8f0;
+				text-decoration: none;
+				font-size: 0.85rem;
+				font-weight: 600;
+				transition: 0.2s ease;
 			}
-			.stream-icons img:hover { filter: none; transform: scale(1.15); }
+			.stream-btn-left {
+				display: flex;
+				align-items: center;
+				gap: 12px;
+			}
+			.stream-btn img {
+				width: 22px;
+				height: 22px;
+				object-fit: contain;
+				transition: 0.2s ease;
+			}
+			.stream-arrow {
+				color: #94a3b8;
+				font-size: 1rem;
+				transition: transform 0.2s ease, color 0.2s ease;
+			}
+			.stream-btn:hover {
+				background: rgba(255, 255, 255, 0.08);
+				border-color: rgba(0, 242, 254, 0.45);
+				color: #fff;
+			}
+			.stream-btn:hover .stream-arrow {
+				color: #00f2fe;
+				transform: translateX(4px);
+			}
 /* Detalii Piesă */
 			.track-details {
 				font-size: 0.83rem;
@@ -129,6 +163,7 @@
 				display: flex;
 				flex-direction: column;
 				gap: 3px;
+				width: 100%;
 			}
 /* Footer */
 			footer {
@@ -192,13 +227,48 @@
 					<a href="../../releases/" onclick="fbq('track', 'ViewContent', {content_name: 'Releases'})";>RELEASES</a>
 				</nav>
 				<img src="../../img/coverart/resurgencetangocover.jpg" alt="Resurgence Tango Cover Art" class="artwork">
-				<p style="font-size: 0.9rem; color: #cbd5e1; font-weight: 600;">Play on your favorite platform.</p>
-				<div class="stream-icons">
-					<a href="https://amazon.com/music/player/albums/B0HM5CCWJW" target="_blank" onclick="fbq('track', 'Lead', {content_name: 'Amazon - Resurgence Tango'});"><img src="../../Icons/amazon-icon48.png" alt="Amazon Music"></a>
-					<a href="https://link.deezer.com/s/350N0XtyCUyEVrpr0rMtv" target="_blank" onclick="fbq('track', 'Lead', {content_name: 'Deezer - Resurgence Tango'});"><img src="../../Icons/deezer-icon48.png" alt="Deezer"></a>
-					<a href="https://youtu.be/UQceaLW9eSA?si=k-f4qzJRukF8TLsK" target="_blank" onclick="fbq('track', 'Lead', {content_name: 'YouTube - Resurgence Tango'});"><img src="../../Icons/youtube2-icon48.png" alt="YouTube"></a>
-					<a href="https://music.apple.com/en/song/resurgence-tango/6819826997" target="_blank" onclick="fbq('track', 'Lead', {content_name: 'Apple - Resurgence Tango'});"><img src="../../Icons/applemusic-icon48.png" alt="Apple Music"></a>
-					<a href="https://open.spotify.com/album/5wBD14HqsCnSn6O3Lg13tw" target="_blank" onclick="fbq('track', 'Lead', {content_name: 'Spotify - Resurgence Tango'});"><img src="../../Icons/spotify-icon48.png" alt="Spotify"></a>
+				
+				<div class="stream-links">
+					<a href="https://amazon.com/music/player/albums/B0HM5CCWJW" 
+					target="_blank" class="stream-btn" onclick="fbq('track', 'Lead', {content_name: 'Amazon - Frozen Heart'})">
+						<div class="stream-btn-left">
+							<img src="../../Icons/amazon-icon48.png" alt="Amazon Music">
+							<span>Play on Amazon Music</span>
+						</div>
+						<span class="stream-arrow">&rarr;</span>
+					</a>
+					<a href="https://link.deezer.com/s/350N0XtyCUyEVrpr0rMtv" 
+					target="_blank" class="stream-btn" onclick="fbq('track', 'Lead', {content_name: 'Deezer - Frozen Heart'})">
+						<div class="stream-btn-left">
+							<img src="../../Icons/deezer-icon48.png" alt="Deezer">
+							<span>Play on Deezer</span>
+						</div>
+						<span class="stream-arrow">&rarr;</span>
+					</a>
+					<a href="https://youtu.be/UQceaLW9eSA?si=k-f4qzJRukF8TLsK" 
+					target="_blank" class="stream-btn" onclick="fbq('track', 'Lead', {content_name: 'YouTube - Frozen Heart'})">
+						<div class="stream-btn-left">
+							<img src="../../Icons/youtube2-icon48.png" alt="YouTube">
+							<span>Play on YouTube</span>
+						</div>
+						<span class="stream-arrow">&rarr;</span>
+					</a>
+					<a href="https://music.apple.com/en/song/resurgence-tango/6819826997" 
+					target="_blank" class="stream-btn" onclick="fbq('track', 'Lead', {content_name: 'Apple - Frozen Heart'})">
+						<div class="stream-btn-left">
+							<img src="../../Icons/applemusic-icon48.png" alt="Apple Music">
+							<span>Play on Apple Music</span>
+						</div>
+						<span class="stream-arrow">&rarr;</span>
+					</a>
+					<a href="https://open.spotify.com/album/5wBD14HqsCnSn6O3Lg13tw" 
+					target="_blank" class="stream-btn" onclick="fbq('track', 'Lead', {content_name: 'Spotify - Frozen Heart'})">
+						<div class="stream-btn-left">
+							<img src="../../Icons/spotify-icon48.png" alt="Spotify">
+							<span>Play on Spotify</span>
+						</div>
+						<span class="stream-arrow">&rarr;</span>
+					</a>
 				</div>
 				<div class="track-details">
 					<p><strong>Produced, Mixed, and Mastered by:</strong> Kenn Loner</p>
