@@ -105,20 +105,54 @@
 				object-fit: cover;
 			}
 
-/* Iconițe Streaming */
-			.stream-icons {
+/* Butoane Streaming (Full Width) */
+			.stream-links {
 				display: flex;
-				justify-content: space-between;
+				flex-direction: column;
+				gap: 8px;
 				width: 100%;
 				padding: 6px 0;
 			}
-			.stream-icons img {
-				width: 20px;
-				height: 20px;
-				filter: grayscale(100%) brightness(0.85);
-				transition: 0.2s;
+			.stream-btn {
+				display: flex;
+				align-items: center;
+				justify-content: space-between;
+				width: 100%;
+				padding: 11px 14px;
+				background: rgba(255, 255, 255, 0.04);
+				border: 1px solid rgba(255, 255, 255, 0.09);
+				border-radius: 4px;
+				color: #e2e8f0;
+				text-decoration: none;
+				font-size: 0.85rem;
+				font-weight: 600;
+				transition: 0.2s ease;
 			}
-			.stream-icons img:hover { filter: none; transform: scale(1.15); }
+			.stream-btn-left {
+				display: flex;
+				align-items: center;
+				gap: 12px;
+			}
+			.stream-btn img {
+				width: 22px;
+				height: 22px;
+				object-fit: contain;
+				transition: 0.2s ease;
+			}
+			.stream-arrow {
+				color: #94a3b8;
+				font-size: 1rem;
+				transition: transform 0.2s ease, color 0.2s ease;
+			}
+			.stream-btn:hover {
+				background: rgba(255, 255, 255, 0.08);
+				border-color: rgba(0, 242, 254, 0.45);
+				color: #fff;
+			}
+			.stream-btn:hover .stream-arrow {
+				color: #00f2fe;
+				transform: translateX(4px);
+			}
 /* Detalii Piesă */
 			.track-details {
 				font-size: 0.83rem;
@@ -128,6 +162,7 @@
 				display: flex;
 				flex-direction: column;
 				gap: 3px;
+				width: 100%;
 			}
 /* Footer */
 			footer {
@@ -144,6 +179,43 @@
 			}
 			footer a { color: #fff; text-decoration: none; opacity: 0.5; }
 			footer a:hover { opacity: 1; }
+        
+			.presave-button {
+				display: block;
+				width: 100%; 
+				background: rgba(29, 185, 84, 0.04);
+				color: #ffffff;
+				text-decoration: none;
+				line-height: 1.6;
+				padding: 16px 0px;            
+				border: 1px solid rgba(29, 185, 84, 0.6);
+				border-radius: 8px; 
+				font-size: 8px;
+				font-weight: 600;
+				letter-spacing: 2px;
+				text-transform: uppercase;
+				margin-bottom: 0px;
+				box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4), inset 0 0 10px rgba(29, 185, 84, 0.1);
+				transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+			}
+	
+			.presave-button:hover {
+					transform: translateY(-3px);
+					border-color: rgba(29, 185, 84, 1);
+					background: rgba(29, 185, 84, 0.12);
+					box-shadow: 0 0 25px rgba(29, 185, 84, 0.45), inset 0 0 8px rgba(29, 185, 84, 0.2);
+			}
+		
+			.presave-button span {
+					font-size: 9px;
+					opacity: 0.8;
+					font-weight: 300;
+					letter-spacing: 1px;
+					display: inline-block;
+					margin-top: 3px;
+					color: #00f2fe; 
+			}
+		
 		</style>
 	</head>
 	<body>
@@ -154,13 +226,48 @@
 					<a href="../../releases/" onclick="fbq('track', 'ViewContent', {content_name: 'Releases'})";>RELEASES</a>
 				</nav>
 				<img src="../../img/coverart/thetrampcover.jpg" alt="The Tramp Cover Art" class="artwork">
-				<p style="font-size: 0.9rem; color: #cbd5e1; font-weight: 600;">Play on your favorite platform.</p>
-				<div class="stream-icons">
-					<a href="https://amazon.com/music/player/albums/B0GV5D671L" target="_blank" onclick="fbq('track', 'Lead', {content_name: 'Amazon - The Tramp'});"><img src="../../Icons/amazon-icon48.png" alt="Amazon Music"></a>
-					<a href="https://link.deezer.com/s/33idgg3gqvWHPicL79pP7" target="_blank" onclick="fbq('track', 'Lead', {content_name: 'Deezer - The Tramp'});"><img src="../../Icons/deezer-icon48.png" alt="Deezer"></a>
-					<a href="https://youtu.be/RLqkjJcSjJY?si=me7MKGWUtrzyuMNz" target="_blank" onclick="fbq('track', 'Lead', {content_name: 'YouTube - The Tramp'});"><img src="../../Icons/youtube2-icon48.png" alt="YouTube"></a>
-					<a href="https://music.apple.com/us/album/the-tramp/1888571127" target="_blank" onclick="fbq('track', 'Lead', {content_name: 'Apple - The Tramp'});"><img src="../../Icons/applemusic-icon48.png" alt="Apple Music"></a>
-					<a href="https://open.spotify.com/album/1zzNlX15V8Umd8x6HrWj3W" target="_blank" onclick="fbq('track', 'Lead', {content_name: 'Spotify - The Tramp'});"><img src="../../Icons/spotify-icon48.png" alt="Spotify"></a>
+				
+				<div class="stream-links">
+					<a href="https://amazon.com/music/player/albums/B0GV5D671L" 
+					target="_blank" class="stream-btn" onclick="fbq('track', 'Lead', {content_name: 'Amazon - Frozen Heart'})">
+						<div class="stream-btn-left">
+							<img src="../../Icons/amazon-icon48.png" alt="Amazon Music">
+							<span>Play on Amazon Music</span>
+						</div>
+						<span class="stream-arrow">&rarr;</span>
+					</a>
+					<a href="https://link.deezer.com/s/33idgg3gqvWHPicL79pP7" 
+					target="_blank" class="stream-btn" onclick="fbq('track', 'Lead', {content_name: 'Deezer - Frozen Heart'})">
+						<div class="stream-btn-left">
+							<img src="../../Icons/deezer-icon48.png" alt="Deezer">
+							<span>Play on Deezer</span>
+						</div>
+						<span class="stream-arrow">&rarr;</span>
+					</a>
+					<a href="https://youtu.be/RLqkjJcSjJY?si=me7MKGWUtrzyuMNz" 
+					target="_blank" class="stream-btn" onclick="fbq('track', 'Lead', {content_name: 'YouTube - Frozen Heart'})">
+						<div class="stream-btn-left">
+							<img src="../../Icons/youtube2-icon48.png" alt="YouTube">
+							<span>Play on YouTube</span>
+						</div>
+						<span class="stream-arrow">&rarr;</span>
+					</a>
+					<a href="https://music.apple.com/us/album/the-tramp/1888571127" 
+					target="_blank" class="stream-btn" onclick="fbq('track', 'Lead', {content_name: 'Apple - Frozen Heart'})">
+						<div class="stream-btn-left">
+							<img src="../../Icons/applemusic-icon48.png" alt="Apple Music">
+							<span>Play on Apple Music</span>
+						</div>
+						<span class="stream-arrow">&rarr;</span>
+					</a>
+					<a href="https://open.spotify.com/album/1zzNlX15V8Umd8x6HrWj3W" 
+					target="_blank" class="stream-btn" onclick="fbq('track', 'Lead', {content_name: 'Spotify - Frozen Heart'})">
+						<div class="stream-btn-left">
+							<img src="../../Icons/spotify-icon48.png" alt="Spotify">
+							<span>Play on Spotify</span>
+						</div>
+						<span class="stream-arrow">&rarr;</span>
+					</a>
 				</div>
 				<div class="track-details">
 					<p><strong>Produced, Mixed, and Mastered by:</strong> Kenn Loner</p>
@@ -170,7 +277,7 @@
 				</div>
 			</div>
 		<footer>
-			<p>© 2026 KENN LONER RECORDS. All rights reserved.</p>
+			<p>© 2026 KENN LONER. All rights reserved.</p>
 			<div>
 				<a href="../privacy.html" onclick="fbq('track', 'ViewContent', {content_name: 'Privacy'})">Privacy Policy</a> |
 				<a href="../terms.html" onclick="fbq('track', 'ViewContent', {content_name: 'Term of Use'})">Terms of Use</a> |
