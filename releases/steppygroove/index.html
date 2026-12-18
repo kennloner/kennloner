@@ -7,16 +7,16 @@
 		<!-- Open Graph (Facebook, WhatsApp, Telegram, LinkedIn) -->
 		<meta property="og:type" content="website">
 		<meta property="og:title" content="Steppy Groove">
-		<meta property="og:description" content="Pre-Save on Spotify.">
+		<meta property="og:description" content="Play on your favorite platform.">
 		<meta property="og:image" content="https://kennloner.com/img/coverart/steppygroovecover.jpg">
 		<meta property="og:url" content="https://kennloner.com/releases/steppygroove">
 		<!-- Twitter -->
 		<meta name="twitter:card" content="summary_large_image">
 		<meta name="twitter:title" content="Steppy Groove">
-		<meta name="twitter:description" content="Pre-Save on Spotify.">
+		<meta name="twitter:description" content="Play on your favorite platform.">
 		<meta name="twitter:image" content="https://kennloner.com/img/coverart/steppygroovecover.jpg">
 		<!-- Favicon -->
-		<link rel="icon" type="image/png" href="https://kennloner.com/img/coverart/steppygroovecover.jpg">			
+		<link rel="icon" type="image/png" href="https://kennloner.com/img/coverart/steppygroovecover.jpg">		
 <!-- Meta Pixel Code -->
 		<script>
 			!function(f,b,e,v,n,t,s)
@@ -106,20 +106,54 @@
 				object-fit: cover;
 			}
 
-/* Iconițe Streaming */
-			.stream-icons {
+/* Butoane Streaming (Full Width) */
+			.stream-links {
 				display: flex;
-				justify-content: space-between;
+				flex-direction: column;
+				gap: 8px;
 				width: 100%;
 				padding: 6px 0;
 			}
-			.stream-icons img {
-				width: 20px;
-				height: 20px;
-				filter: grayscale(100%) brightness(0.85);
-				transition: 0.2s;
+			.stream-btn {
+				display: flex;
+				align-items: center;
+				justify-content: space-between;
+				width: 100%;
+				padding: 11px 14px;
+				background: rgba(255, 255, 255, 0.04);
+				border: 1px solid rgba(255, 255, 255, 0.09);
+				border-radius: 4px;
+				color: #e2e8f0;
+				text-decoration: none;
+				font-size: 0.85rem;
+				font-weight: 600;
+				transition: 0.2s ease;
 			}
-			.stream-icons img:hover { filter: none; transform: scale(1.15); }
+			.stream-btn-left {
+				display: flex;
+				align-items: center;
+				gap: 12px;
+			}
+			.stream-btn img {
+				width: 22px;
+				height: 22px;
+				object-fit: contain;
+				transition: 0.2s ease;
+			}
+			.stream-arrow {
+				color: #94a3b8;
+				font-size: 1rem;
+				transition: transform 0.2s ease, color 0.2s ease;
+			}
+			.stream-btn:hover {
+				background: rgba(255, 255, 255, 0.08);
+				border-color: rgba(0, 242, 254, 0.45);
+				color: #fff;
+			}
+			.stream-btn:hover .stream-arrow {
+				color: #00f2fe;
+				transform: translateX(4px);
+			}
 /* Detalii Piesă */
 			.track-details {
 				font-size: 0.83rem;
@@ -129,6 +163,7 @@
 				display: flex;
 				flex-direction: column;
 				gap: 3px;
+				width: 100%;
 			}
 /* Footer */
 			footer {
@@ -191,13 +226,55 @@
 					<a href="../../" onclick="fbq('track', 'ViewContent', {content_name: 'Main Stage'})";>KENN LONER</a>
 					<a href="../../releases/" onclick="fbq('track', 'ViewContent', {content_name: 'Releases'})";>RELEASES</a>
 				</nav>
-				<iframe src="https://show.co/social-unlock/1kNawNglmnhdvfVgshkORo/widget" width="100%" height="300" frameborder="0"></iframe>
+				<img src="../../img/coverart/steppygroovecover.jpg" alt="Steppy Groove Cover Art" class="artwork">
+				
+				<div class="stream-links">
+					<a href="https://www.amazon.com/music/player/albums/B0HRHPW9R5" 
+					target="_blank" class="stream-btn" onclick="fbq('track', 'Lead', {content_name: 'Amazon - Frozen Heart'})">
+						<div class="stream-btn-left">
+							<img src="../../Icons/amazon-icon48.png" alt="Amazon Music">
+							<span>Play on Amazon Music</span>
+						</div>
+						<span class="stream-arrow">&rarr;</span>
+					</a>
+					<a href="https://link.deezer.com/s/35gK7XOujaHuAYMztbGuL" 
+					target="_blank" class="stream-btn" onclick="fbq('track', 'Lead', {content_name: 'Deezer - Frozen Heart'})">
+						<div class="stream-btn-left">
+							<img src="../../Icons/deezer-icon48.png" alt="Deezer">
+							<span>Play on Deezer</span>
+						</div>
+						<span class="stream-arrow">&rarr;</span>
+					</a>
+					<a href="https://youtu.be/lVacLTD2GSc?si=jgFfypNQuI_ndprX" 
+					target="_blank" class="stream-btn" onclick="fbq('track', 'Lead', {content_name: 'YouTube - Frozen Heart'})">
+						<div class="stream-btn-left">
+							<img src="../../Icons/youtube2-icon48.png" alt="YouTube">
+							<span>Play on YouTube</span>
+						</div>
+						<span class="stream-arrow">&rarr;</span>
+					</a>
+					<a href="https://music.lnk.to/m27dig" 
+					target="_blank" class="stream-btn" onclick="fbq('track', 'Lead', {content_name: 'Apple - Frozen Heart'})">
+						<div class="stream-btn-left">
+							<img src="../../Icons/applemusic-icon48.png" alt="Apple Music">
+							<span>Play on Apple Music</span>
+						</div>
+						<span class="stream-arrow">&rarr;</span>
+					</a>
+					<a href="https://open.spotify.com/album/1Xtc8pAa6mcbdzExKv2BBa" 
+					target="_blank" class="stream-btn" onclick="fbq('track', 'Lead', {content_name: 'Spotify - Frozen Heart'})">
+						<div class="stream-btn-left">
+							<img src="../../Icons/spotify-icon48.png" alt="Spotify">
+							<span>Play on Spotify</span>
+						</div>
+						<span class="stream-arrow">&rarr;</span>
+					</a>
+				</div>
 				<div class="track-details">
 					<p><strong>Produced, Mixed, and Mastered by:</strong> Kenn Loner</p>
-					<p><strong>Release date:</strong> Decembre 18, 2026</p>
+					<p><strong>Release date:</strong> November 20, 2026</p>
 					<p>"Steppy Groove" is a high-energy Dance track, driven by a bold, rhythmically steppy brass lead and a sharp  sawtooth bassline.</p>
 					<p>The track features fun, uplifting melody progression built around driving electro elements.</p>
-					
 				</div>
 			</div>
 		<footer>
